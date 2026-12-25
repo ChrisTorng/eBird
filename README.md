@@ -1,5 +1,7 @@
 # eBird 工具
 
+![Project preview](docs/project-preview.webp)
+
 [鳥訊快報整理](https://christorng.idv.tw/eBird/alerts/)：貼上 [eBird 鳥訊快報](https://ebird.org/alerts) 郵件，將相同地點的鳥種群組、簡化中英名稱，並將網址放在地點與時間上，支援清單及表格。
 
 ![清單](images/eBirdList.png)
